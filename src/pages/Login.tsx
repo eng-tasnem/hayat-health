@@ -125,6 +125,7 @@ export default function Login() {
                   <Lock className="w-4 h-4" />
                   دخول المدير
                 </button>
+                   <p className="text-xs text-outline text-center">...</p>
               </form>
             )}
           </div>
@@ -133,4 +134,3 @@ export default function Login() {
     </PageTransition>
   )
 }
-     <p className="text-xs text-outline text-center">كلمة المرور الافتراضية: admin123</p>
