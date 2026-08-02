@@ -30,7 +30,7 @@ jobs:
           node-version: 20
 
       - name: Install dependencies
-        run: npm ci
+        run: npm install # 👈 تم التعديل هنا ليتفادى خطأ الـ Build
 
       - name: Build project
         run: npm run build
@@ -41,7 +41,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: './dist' # رفع المخرجات الجاهزة
+          path: './dist'
 
       - name: Deploy to GitHub Pages
         id: deployment
