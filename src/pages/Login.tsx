@@ -14,7 +14,7 @@ export default function Login() {
   const [password, setPassword] = useState('')
   const [error, setError] = useState('')
 
-  const handleUserLogin = <p className="text-xs text-outline text-center">كلمة المرور الافتراضية: </p> (e: React.FormEvent) => {
+  const handleUserLogin = (e: React.FormEvent) => {
     e.preventDefault()
     if (!name.trim() || !phone.trim()) {
       setError('يرجى إدخال الاسم ورقم الهاتف')
