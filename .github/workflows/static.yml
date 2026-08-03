@@ -24,7 +24,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          submodules: false # يتجاوز خطأ .gitmodules
+          submodules: false
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -35,7 +35,9 @@ jobs:
         run: npm install
 
       - name: Build project
-        run: npx vite build
+        run: |
+          chmod +x node_modules/.bin/*
+          npm run build
 
       - name: Setup Pages
         uses: actions/configure-pages@v4
